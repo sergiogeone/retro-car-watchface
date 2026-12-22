@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WatchFace width="450" height="450">
+    <Metadata key="CLOCK_TYPE" value="DIGITAL" />
+    <Metadata key="PREVIEW_TIME" value="12:35:00" />
+    <BitmapFonts>
+        <BitmapFont name="arcade">
+            <Character name="0" resource="digit_0" width="46" height="66" />
+            <Character name="1" resource="digit_1" width="46" height="66" />
+            <Character name="2" resource="digit_2" width="46" height="66" />
+            <Character name="3" resource="digit_3" width="46" height="66" />
+            <Character name="4" resource="digit_4" width="46" height="66" />
+            <Character name="5" resource="digit_5" width="46" height="66" />
+            <Character name="6" resource="digit_6" width="46" height="66" />
+            <Character name="7" resource="digit_7" width="46" height="66" />
+            <Character name="8" resource="digit_8" width="46" height="66" />
+            <Character name="9" resource="digit_9" width="46" height="66" />
+            <Character name=":" resource="digit_colon" width="22" height="66" />
+        </BitmapFont>
+    </BitmapFonts>
+    <Scene backgroundColor="#000000">
+        <PartImage x="0" y="0" width="450" height="450" alpha="255">
+            <Variant mode="AMBIENT" target="alpha" value="38" />
+            <Image resource="background" />
+        </PartImage>
+        <DigitalClock x="103" y="48" width="244" height="78">
+            <TimeText x="0" y="0" width="244" height="78" format="hh:mm" hourFormat="24">
+                <BitmapFont family="arcade" size="78" />
+            </TimeText>
+        </DigitalClock>
+        <PartText x="135" y="136" width="180" height="30" alpha="255">
+            <Variant mode="AMBIENT" target="alpha" value="160" />
+            <Text align="CENTER">
+                <Font family="press_start_2p" size="17" color="#ffffff">
+                    <Template>%s %d.%d<Parameter expression="[DAY_OF_WEEK_S]" /><Parameter expression="[DAY]" /><Parameter expression="[MONTH]" /></Template>
+                </Font>
+            </Text>
+        </PartText>
+    </Scene>
+</WatchFace>
